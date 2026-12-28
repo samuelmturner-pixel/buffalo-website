@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Buffalo Machine Co.</title>
+<meta name="claude:search" content="Website for Buffalo Machine Co., a Nashville contractor for land clearing, demolition, excavation and concrete. Black on khaki with a large bison skull logo, heavy block lettering, job photos, before-and-after pairs and two short job videos. Home, Services, Work and Contact tabs with a quote form.">
+<meta name="description" content="Land clearing, demolition, excavation and concrete in Nashville and Middle Tennessee. (615) 339-8264.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Bungee;src:url(bungee.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--k:#c2b494;--b:#12110f;--g:clamp(20px,4vw,56px);--s:clamp(72px,9vw,136px)}
+*{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--k);color:var(--b);font:450 18px/1.6 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,figure{margin:0}h1,h2,.d{font-family:Bungee,Impact,sans-serif;font-weight:400;line-height:1.08;letter-spacing:-.02em}
+h1{font-size:clamp(44px,8vw,120px)}h2{font-size:clamp(32px,5vw,72px)}
+p{max-width:60ch}p+p{margin-top:1em}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:2px}
+img,video{display:block;width:100%;height:auto;background:#a99b7b}
+.w{padding-inline:var(--g)}:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+[data-page]{display:none}[data-page].on{display:block}
+.btn{display:inline-block;background:var(--b);color:var(--k);font:650 18px/1 Archivo,Arial,sans-serif;padding:20px 28px;border:0;text-decoration:none;cursor:pointer}.btn:hover{background:#36322a}
+
+header{position:sticky;top:0;z-index:9;background:var(--k)}
+header .in{display:flex;align-items:center;gap:40px;min-height:84px;border-bottom:3px solid var(--b)}
+header .logo{width:118px;display:none;flex:none}.away header .logo{display:block}header .logo img{background:none}
+nav{display:flex;gap:36px}nav a,.tel{font-weight:650;text-decoration:none;padding:12px 0;white-space:nowrap}
+nav a{box-shadow:inset 0 0 0 var(--b)}nav a:hover,nav a[aria-current]{box-shadow:inset 0 -3px 0 var(--b)}.tel{margin-left:auto}
+@media(max-width:760px){header .in{flex-wrap:wrap;gap:0 16px;padding-top:6px;min-height:0}nav{order:3;width:100%;justify-content:space-between;gap:0}header .logo{display:block;width:88px}}
+
+.lock{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);align-items:center;padding-block:clamp(32px,4vw,56px) clamp(40px,5vw,72px)}
+.lock img{background:none}.lock .sk{max-height:min(62vh,600px);object-fit:contain}
+.lock h1{font:600 clamp(22px,2.4vw,34px)/1.3 Archivo,Arial,sans-serif;letter-spacing:-.015em;margin:36px 0 32px;max-width:20em}
+.wide{aspect-ratio:16/9;object-fit:cover;object-position:50% 52%;max-height:86vh}
+@media(max-width:760px){.lock{grid-template-columns:1fr;gap:28px}.lock .sk{max-height:300px}.lock h1{margin:24px 0}.wide{aspect-ratio:1}}
+
+.dark{background:var(--b);color:var(--k);padding-block:var(--s)}
+.pick{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:start}
+[role=tablist]{display:grid}[role=tab]{font:400 clamp(30px,5.1vw,78px)/1.24 Bungee,Impact,sans-serif;letter-spacing:-.02em;text-align:left;background:none;border:0;padding:0;color:#7d7461;cursor:pointer;transition:color .15s}[role=tab]:hover,[role=tab][aria-selected=true]{color:var(--k)}
+[role=tabpanel] img{aspect-ratio:5/4;object-fit:cover;margin-bottom:24px}[role=tabpanel] a{display:inline-block;margin-top:16px;font-weight:650}
+@media(max-width:860px){.pick{grid-template-columns:1fr}[role=tab]{padding:5px 0}}
+
+.sec{padding-block:var(--s)}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,1.6vw,24px)}.trio{grid-template-columns:repeat(3,minmax(0,1fr))}
+figure img,figure video{aspect-ratio:1;object-fit:cover}figcaption{padding-top:14px;font-weight:550;line-height:1.4}
+.job{display:grid;gap:clamp(20px,2.4vw,36px);padding-block:clamp(40px,5vw,72px);border-top:3px solid var(--b)}.job[hidden]{display:none}.job h2{font-size:clamp(26px,3.2vw,46px)}.job .land img{aspect-ratio:2/1}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:24px 6vw}.split p{font-size:clamp(18px,1.5vw,21px)}
+.v{position:relative}.v button{position:absolute;right:12px;bottom:12px;min-height:44px;padding:0 16px;background:var(--b);color:var(--k);border:0;font:650 15px Archivo,Arial,sans-serif;cursor:pointer}
+.top{padding-block:clamp(40px,6vw,88px)}
+.sv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 5vw;padding-block:clamp(40px,5vw,80px);border-top:3px solid var(--b);align-items:start}.sv h2{margin-bottom:28px;font-size:clamp(30px,4vw,58px)}.sv .ph{aspect-ratio:4/5;object-fit:cover}.sv .ph.l{aspect-ratio:4/3}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 5vw}.facts dt{font-weight:750;margin-bottom:6px}
+.filt{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:40px}.filt button{min-height:48px;padding:0 20px;font:650 17px Archivo,Arial,sans-serif;background:none;border:3px solid var(--b);color:var(--b);cursor:pointer}.filt button[aria-pressed=true]{background:var(--b);color:var(--k)}
+@media(max-width:760px){.split,.sv,.facts{grid-template-columns:1fr}.trio{grid-template-columns:1fr}.sv .ph,.trio img{aspect-ratio:4/3}.job .land img{aspect-ratio:4/3}}
+
+.con{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px 7vw;padding-bottom:var(--s)}.con .d{font-size:clamp(27px,3.5vw,50px);text-decoration:none;display:block}.con .mail{display:block;margin:14px 0 36px;font-weight:650;overflow-wrap:anywhere}.con dt{font-weight:750}.con dd{margin:2px 0 22px;max-width:44ch}
+form{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-content:start}label{font-weight:650}form input:not([type=checkbox]),textarea{display:block;width:100%;min-height:54px;margin-top:6px;border:3px solid var(--b);border-radius:0;background:#e9e2d0;color:var(--b);font:500 18px Archivo,Arial,sans-serif;padding:12px 14px}.f{grid-column:1/-1}
+.ok{display:grid;grid-template-columns:24px 1fr;gap:12px;font-size:15px;font-weight:500;line-height:1.45}.ok input{width:22px;height:22px;margin:0;accent-color:var(--b)}.hp{position:absolute;left:-9999px}
+@media(max-width:860px){.con{grid-template-columns:1fr}}@media(max-width:460px){form{grid-template-columns:1fr}}
+
+footer{background:var(--b);color:var(--k);padding-block:clamp(48px,6vw,88px) 32px}footer .d{font-size:clamp(34px,7.4vw,112px);text-decoration:none;display:block}
+footer .r{display:flex;flex-wrap:wrap;gap:8px 32px;margin-top:40px;font-size:16px}footer details{flex-basis:100%}summary{cursor:pointer;padding:8px 0}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><div class="w"><div class="in"><a class="logo" href="#home" aria-label="Buffalo Machine Co., home"><img src="word.png" width="1200" height="408" alt=""></a><nav aria-label="Main"><a href="#home">Home</a><a href="#services">Services</a><a href="#work">Work</a><a href="#contact">Contact</a></nav><a class="tel" href="tel:+16153398264">(615) 339-8264</a></div></div></header>
+<main>
+
+<section data-page="home" class="on">
+<div class="w lock"><img class="sk" src="skull.png" width="1300" height="1214" alt="Bison skull with a chain hanging from one horn"><div><img src="word.png" width="1200" height="408" alt="Buffalo Machine Co."><h1>Land clearing, demolition, excavation and concrete in Nashville, Tennessee.</h1><a class="btn" href="#contact">Get a price</a></div></div>
+<img class="wide" src="mulcher.jpg" width="1206" height="1053" alt="Cat 255 track loader with a forestry mulcher, parked on fresh mulch in evening light">
+<div class="dark"><div class="w pick"><div role="tablist" aria-label="Services" aria-orientation="vertical">
+<button role="tab" id="t0" aria-controls="p0" aria-selected="true">Land clearing</button><button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1">Demolition</button><button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Excavation</button><button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Concrete</button></div>
+<div>
+<div role="tabpanel" id="p0" aria-labelledby="t0"><img src="stump.jpg" width="1391" height="1082" alt="A large tree pulled over with its root ball out of the ground"><p>We take out the trees and the brush, and we pull the stumps instead of cutting them off at the ground. We do forestry mulching too.</p><a href="#services/clearing">More on land clearing</a></div>
+<div role="tabpanel" id="p1" aria-labelledby="t1" hidden><img src="found-before.jpg" width="1500" height="1519" alt="Old concrete patio beside a brick house"><p>We take down houses, barns and sheds, and we take out slabs and patios like this one. We load out the debris and haul it off.</p><a href="#services/demolition">More on demolition</a></div>
+<div role="tabpanel" id="p2" aria-labelledby="t2" hidden><img src="trench.jpg" width="1500" height="1000" alt="Footing trench dug around a building layout"><p>We dig footings, crawl spaces, basements and utility trenches, and we build house pads and gravel driveways.</p><a href="#services/excavation">More on excavation</a></div>
+<div role="tabpanel" id="p3" aria-labelledby="t3" hidden><img src="found-forms.jpg" width="1500" height="1519" alt="Foundation walls in plywood forms with fresh concrete"><p>We form and pour footings, foundation walls, slabs, driveways and patios for builders and homeowners.</p><a href="#services/concrete">More on concrete</a></div>
+</div></div></div>
+<div class="w sec"><div class="pair"><figure><img src="woods-before.jpg" width="1500" height="1540" alt="Woods grown up with underbrush around a large tree" loading="lazy"><figcaption>Before</figcaption></figure><figure><img src="woods-after.jpg" width="1500" height="1540" alt="The same woods with the underbrush mulched and the large trees standing" loading="lazy"><figcaption>After we mulched it. The big trees stayed.</figcaption></figure></div><p style="margin-top:32px"><a href="#work" style="font-weight:650">See more of our work</a></p></div>
+<div class="w split" style="padding-bottom:var(--s)"><h2>Who we work for</h2><div><p>We work for builders and general contractors as a sub, and we work directly for people who own the land.</p><p>If you bought a few acres and can't get to the spot where the house is supposed to go, we can open up the road in, set the culvert, clear the house site and get it graded for footings. You'd be dealing with one company for all of it.</p></div></div>
+</section>
+
+<section data-page="services"><div class="w"><div class="top"><h1>Services</h1></div>
+<div class="sv" id="clearing"><div><h2>Land clearing</h2><p>We take out the trees, the brush and the stumps. We pull the stumps instead of cutting them off at the ground, because whatever stays in the dirt is going to be a problem later if you plan to build, fence or mow there.</p><p>You'll need to decide what happens to the pile. Hauling it off costs the most. If you have the room and the county allows it, we can dig a pit and burn it on site, and we'll apply for the burn permit. If there are oaks you want sawn into lumber, tell us before we start and we'll set the logs aside.</p><p>We also do forestry mulching. It grinds the brush and smaller trees where they stand and leaves the mulch on the ground, so there's no pile to deal with. It works well for trails, fence lines and getting a path into a property. The roots stay in the ground, so if you're going to build there, you'll want it grubbed instead.</p></div><img class="ph" src="woods-cat.jpg" width="1500" height="1720" alt="Track loader with a mulcher at the start of a new trail in fall woods" loading="lazy"></div>
+<div class="sv" id="demolition"><div><h2>Demolition</h2><p>We take down houses, barns, sheds and other small buildings, and we take out slabs and basements. We load out the debris and haul it off.</p><p>If there's good lumber in an old barn, we can pull it and stack it for you before the rest comes down. Some older buildings need an asbestos survey before the demolition starts, and we'll let you know if yours looks like one of them.</p></div><img class="ph l" src="found-before.jpg" width="1500" height="1519" alt="Concrete patio beside a house before it was removed" loading="lazy"></div>
+<div class="sv" id="excavation"><div><h2>Excavation</h2><p>We dig footings, crawl spaces, basements and utility trenches, and we build house pads and gravel driveways. On a pad, the fill goes in compacted lifts and we check the grade with a laser before we leave.</p><p>If your driveway keeps washing out, more gravel won't fix it by itself. The water needs somewhere to go first, so we'll look at the ditches and culverts before we talk about stone.</p></div><div class="v"><video src="dig.mp4" poster="dig.jpg" width="960" height="720" muted loop playsinline preload="metadata" aria-label="Excavator digging and piling red clay"></video><button type="button">Play</button></div></div>
+<div class="sv" id="concrete"><div><h2>Concrete</h2><p>We form and pour footings, foundation walls, piers, slabs, driveways, sidewalks and patios for builders and homeowners.</p><p>We can do the digging and the concrete, so you aren't waiting on one sub to finish before the next one can start.</p></div><img class="ph" src="footing.jpg" width="1500" height="1600" alt="Poured footing with vertical rebar set for a foundation wall" loading="lazy"></div>
+</div><div class="dark"><dl class="w facts"><div><dt>Insurance</dt><dd>We carry $1M per occurrence and $2M aggregate in general liability, and we can send you a certificate the same day.</dd></div><div><dt>Erosion control</dt><dd>We hold the state EPSC Level 1 certification for erosion prevention and sediment control.</dd></div><div><dt>Burning</dt><dd>We have a Tennessee Certified Burn Manager. The state requires a burn permit from October 15 through May 15.</dd></div></dl></div></section>
+
+<section data-page="work"><div class="w"><div class="top" style="padding-bottom:32px"><h1>Work</h1></div>
+<div class="filt" role="group" aria-label="Show"><button aria-pressed="true" data-f="">Everything</button><button aria-pressed="false" data-f="clear">Clearing</button><button aria-pressed="false" data-f="dirt">Dirt work</button><button aria-pressed="false" data-f="conc">Concrete</button></div>
+<div class="job" data-k="dirt conc"><h2>Patio to foundation</h2><div class="pair trio"><figure><img src="found-before.jpg" width="1500" height="1519" alt="Old patio beside the house"><figcaption>The old patio</figcaption></figure><figure><img src="found-forms.jpg" width="1500" height="1519" alt="Plywood wall forms full of fresh concrete"><figcaption>Walls formed and poured</figcaption></figure><figure><img src="found-after.jpg" width="1500" height="1519" alt="Finished foundation walls with gravel inside"><figcaption>Forms off, stone down</figcaption></figure></div></div>
+<div class="job" data-k="clear"><h2>Mulched woods</h2><div class="pair"><figure><img src="woods-before.jpg" width="1500" height="1540" alt="Woods full of underbrush" loading="lazy"><figcaption>Before</figcaption></figure><figure><img src="woods-after.jpg" width="1500" height="1540" alt="Same woods opened up" loading="lazy"><figcaption>After</figcaption></figure></div></div>
+<div class="job" data-k="conc"><h2>Poured walls</h2><div class="land"><figure><img src="walls.jpg" width="1700" height="884" alt="Long poured concrete foundation wall in a grass field" loading="lazy"></figure></div><div class="pair"><figure><img src="wall-forms.jpg" width="1500" height="1288" alt="Wall forms braced and ready" loading="lazy"><figcaption>Wall forms set and braced</figcaption></figure><figure><img src="footing.jpg" width="1500" height="1600" alt="Footing with rebar standing" loading="lazy"><figcaption>Footing poured with the wall steel standing</figcaption></figure></div></div>
+<div class="job" data-k="dirt conc"><h2>Footings and slab</h2><div class="pair"><figure><img src="trench.jpg" width="1500" height="1000" alt="Footing trenches dug around a layout" loading="lazy"><figcaption>Footings dug</figcaption></figure><figure><div class="v"><video src="slab.mp4" poster="slab.jpg" width="1080" height="1188" muted loop playsinline preload="metadata" aria-label="Slow pan across a freshly finished slab"></video><button type="button">Play</button></div><figcaption>Slab finished</figcaption></figure></div></div>
+<div class="job" data-k="clear"><h2>Fence line</h2><div class="pair"><figure><img src="fence-before.jpg" width="1500" height="1500" alt="Overgrown fence line across a field" loading="lazy"><figcaption>Before</figcaption></figure><figure><img src="fence-after.jpg" width="1500" height="1500" alt="The same field with the fence line gone" loading="lazy"><figcaption>After</figcaption></figure></div></div>
+<div class="job" data-k="clear"><h2>Trees and trails</h2><div class="pair"><figure><img src="stump.jpg" width="1391" height="1082" alt="Tree down with the root ball pulled" loading="lazy"><figcaption>Tree pulled with the root ball</figcaption></figure><figure><img src="trail.jpg" width="1500" height="2000" alt="Wide mulched path into the woods" loading="lazy"><figcaption>Mulched path into the woods</figcaption></figure></div></div>
+<div class="job" data-k="dirt"><h2>House pad</h2><div class="land"><figure><img src="pad.jpg" width="1622" height="824" alt="Graded red clay building pad" loading="lazy"></figure></div></div>
+</div></section>
+
+<section data-page="contact"><div class="w"><div class="top"><h1>Contact</h1></div><div class="con"><div><a class="d" href="tel:+16153398264">615.339.8264</a><a class="mail" href="mailto:buffalomachineco@gmail.com">buffalomachineco@gmail.com</a><dl><dt>Bids</dt><dd>We get most bids back to you within 48 hours. If you have plans, email them.</dd><dt>Where we work</dt><dd>Davidson, Williamson, Rutherford, Wilson, Sumner, Maury and Dickson counties. If you're outside those, call and ask.</dd></dl></div>
+<form id="ask" name="quote" method="POST" data-netlify="true" netlify-honeypot="company"><input type="hidden" name="form-name" value="quote"><p class="hp"><label>Leave empty<input id="company" name="company" tabindex="-1" autocomplete="off"></label></p><label for="who">Name<input id="who" name="name" autocomplete="name" required></label><label for="ph">Phone<input id="ph" name="phone" type="tel" autocomplete="tel" required></label><label class="f" for="where">Job address<input id="where" name="address" autocomplete="street-address" required></label><label class="f" for="more">What do you need done?<textarea id="more" name="details" rows="4"></textarea></label><label class="f ok" for="sms"><input type="checkbox" id="sms" name="texts-ok" value="yes"><span>OK to text me about this job. Message and data rates may apply. Reply STOP to stop or HELP for help. Optional.</span></label><div class="f"><button class="btn">Send</button><p id="said" role="status" style="margin-top:14px;font-weight:650"></p></div></form></div></div></section>
+</main>
+<footer><div class="w"><a class="d" href="tel:+16153398264">615.339.8264</a><div class="r"><span>Buffalo Machine Co., LLC</span><span>Nashville, Tennessee</span><a href="mailto:buffalomachineco@gmail.com">buffalomachineco@gmail.com</a><details><summary>Privacy</summary><p>What you send is used to answer you and price the work. It isn't sold or shared for marketing. Texts are only about your job, and you can reply STOP at any time. An automated assistant may take calls and write down the details.</p></details></div></div></footer>
+<script>{
+const $=(s,r=document)=>[...r.querySelectorAll(s)],P=['home','services','work','contact'],f=document.getElementById('ask'),m=document.getElementById('said'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go=()=>{const [h,sub]=location.hash.slice(1).split('/'),p=P.includes(h)?h:'home';$('[data-page]').forEach(s=>s.classList.toggle('on',s.dataset.page===p));document.body.classList.toggle('away',p!=='home');$('nav a').forEach(a=>a.hash==='#'+p?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));const t=sub&&document.getElementById(sub);scrollTo(0,t?t.getBoundingClientRect().top+scrollY-document.querySelector('header').offsetHeight:0)};
+addEventListener('hashchange',go);go();
+const T=$('[role=tab]'),sel=(t,k)=>{T.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});if(k)t.focus()};
+T.forEach((t,i)=>{t.onclick=()=>sel(t);t.onkeydown=e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();sel(T[(i+d+T.length)%T.length],1)}}});
+$('.filt button').forEach(b=>b.onclick=()=>{$('.filt button').forEach(x=>x.setAttribute('aria-pressed',x===b));$('.job').forEach(j=>j.hidden=!!b.dataset.f&&!j.dataset.k.split(' ').includes(b.dataset.f))});
+const io=new IntersectionObserver(es=>es.forEach(({target:v,isIntersecting:on})=>{if(on&&!calm&&!v.dataset.stop)v.play().catch(()=>{});else if(!on)v.pause()}),{threshold:.25});
+$('.v').forEach(d=>{const v=d.querySelector('video'),b=d.querySelector('button');v.onplay=()=>b.textContent='Pause';v.onpause=()=>b.textContent='Play';b.onclick=()=>{if(v.paused){delete v.dataset.stop;v.play()}else{v.dataset.stop=1;v.pause()}};io.observe(v)});
+f.addEventListener('submit',async e=>{e.preventDefault();if(!/buffalomachineco\.com$|\.netlify\.app$/.test(location.hostname)){m.textContent='This is a preview, so nothing was sent.';return}
+m.textContent='Sending';try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()});if(!r.ok)throw 0;f.reset();m.textContent='Sent. Thanks.'}catch{m.textContent='That didn\'t send. Call or text (615) 339-8264.'}});
+}</script></body></html>
